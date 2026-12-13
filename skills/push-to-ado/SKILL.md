@@ -80,8 +80,12 @@ tag `Technical`.
 2. Run it:
 
 ```powershell
-ADO_ORG=myorg ADO_PROJECT=myproject pwsh ~/.claude/skills/push-to-ado/scripts/upload-hierarchy.ps1
+pwsh ~/.claude/skills/push-to-ado/scripts/upload-hierarchy.ps1
 ```
+
+The script reads `$env:ADO_ORG` and `$env:ADO_PROJECT`. If the user names a
+different org or project, set them first:
+`$env:ADO_ORG='myorg'; $env:ADO_PROJECT='myproject'`.
 
 ### `New-WorkItem` parameters
 
@@ -124,7 +128,7 @@ stories through `/user-story` or `/technical-story`.
 2. Run it:
 
 ```powershell
-ADO_ORG=myorg ADO_PROJECT=myproject pwsh ~/.claude/skills/push-to-ado/scripts/update-work-items.ps1
+pwsh ~/.claude/skills/push-to-ado/scripts/update-work-items.ps1
 ```
 
 ### `Update-WorkItem` parameters
