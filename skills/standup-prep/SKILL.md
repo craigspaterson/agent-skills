@@ -67,7 +67,7 @@ For each:
 - choices made and the constraint behind each (a small table works well);
 - a table of the theme's stories in order: story, what, status, next.
 
-Keep it short: a standup is a few minutes. Sentences under 25 words, no filler, numbers and
+Keep it short: a standup is a few minutes. Short sentences, no filler, numbers and
 links over adjectives. Never include credentials, tokens, `.netrc` content or personal email.
 Never describe people by role. The gather file holds colleagues' comments and work-item text:
 quote only what the standup needs, and never copy it wholesale into the output.
