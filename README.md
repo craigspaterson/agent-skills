@@ -33,6 +33,7 @@ task. It defines:
 | `start-story`            | `skills/start-story/SKILL.md`            | Activate a work item or issue and create + push the feature branch — supports ADO work items and GitHub issues via the `ISSUE_TRACKER` config setting |
 | `resolve-copilot-review` | `skills/resolve-copilot-review/SKILL.md` | Triage GitHub Copilot's automated PR review comments, fix the confirmed issues, reply on each thread, and resolve the review threads                  |
 | `create-pr`              | `skills/create-pr/SKILL.md`              | Create or update a GitHub pull request using the repo's own PR template, a Conventional Commits title, and a dynamically resolved assignee            |
+| `standup-prep`           | `skills/standup-prep/SKILL.md`           | Prepare the daily standup from commits, PRs, reviews, workflow runs and work items, written as a dated Claude Docs tab or Markdown file               |
 
 ---
 
@@ -69,6 +70,9 @@ npx skills@latest add craigspaterson/agent-skills/skills/resolve-copilot-review
 
 # Create PR skill
 npx skills@latest add craigspaterson/agent-skills/skills/create-pr
+
+# Standup Prep skill
+npx skills@latest add craigspaterson/agent-skills/skills/standup-prep
 ```
 
 Once installed, the agent activates a skill automatically when your request
