@@ -1,6 +1,6 @@
 ---
 name: user-story
-description: Draft Jira-formatted User Stories with Acceptance Criteria. Use this skill whenever the user wants to write, create, draft, refine, or improve a user story, epic, ticket, or feature request — especially when they mention Jira, acceptance criteria, agile, scrum, sprints, or backlog items. Trigger even for casual phrasing like "write a story for...", "create a ticket for...", "help me describe this feature", or "I need a Jira issue for...". Also trigger when the user pastes a rough feature idea and wants it turned into a structured story.
+description: Draft Jira-formatted User Stories with Acceptance Criteria for human-facing features. Use whenever the user wants to write, draft, refine or improve a user story, epic, ticket or feature request (including turning a rough feature idea into a structured story), however casually phrased. For infrastructure, CI/CD, IAM or backend-logic work with no human actor, use technical-story instead.
 ---
 
 # User Story Skill
